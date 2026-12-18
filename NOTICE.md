@@ -9,6 +9,10 @@ This repository contains a port for **MediaPortal 1.39** (x86 and x64).
   assemblies that no longer exist removed (`WindowPlugins`,
   `Microsoft.DirectX*`), SVN placeholders (`$WCREV$`) replaced in
   `AssemblyInfo.cs`, build events that require an SVN/ILMerge toolchain disabled.
+* Per-architecture plugin builds: the x64 build references the System.Data.SQLite
+  1.0.117 assembly shipped with MediaPortal 1.39 x64, the x86 build references
+  System.Data.SQLite 1.0.118; the package installs the SQLite assemblies for x86
+  only.
 
 The original code is licensed as stated above; these changes are distributed under
 the same licence.

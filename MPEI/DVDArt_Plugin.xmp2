@@ -10,11 +10,18 @@
         <Description>DVDArt Plugin install</Description>
         <Files>
           <Items>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\DVDArt_Plugin.dll</LocalFileName>
+              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\x86\Release\DVDArt_Plugin.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{9d3d7efb-e025-422a-8fdd-f24ccf451cfd}-DVDArt_Plugin.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\process\DVDArt_Plugin.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x64">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\x64\Release\DVDArt_Plugin.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a4b1d5c2-6f0e-4c39-9e5b-2c7d8f1a3b64}-DVDArt_Plugin.dll</ZipFileName>
               <DestinationFilename>%Plugins%\process\DVDArt_Plugin.dll</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
@@ -34,7 +41,7 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\tagnetlib.dll</LocalFileName>
+              <LocalFileName>..\External\tagnetlib.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{2c0a847e-bd47-410c-8ed9-aee27c11666f}-tagnetlib.dll</ZipFileName>
               <DestinationFilename>%Plugins%\process\tagnetlib.dll</DestinationFilename>
             </FileItem>
@@ -48,25 +55,18 @@
         <Description>SQLite</Description>
         <Files>
           <Items>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
-              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\System.Data.SQLite.dll</LocalFileName>
+              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\x86\Release\System.Data.SQLite.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{1fbd08de-c668-40b0-9f4f-2979ade36654}-System.Data.SQLite.dll</ZipFileName>
               <DestinationFilename>%Plugins%\process\System.Data.SQLite.dll</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\x86\SQLite.Interop.dll</LocalFileName>
+              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\x86\Release\x86\SQLite.Interop.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{44695331-cbee-4680-b0c9-ff9c925b56fa}-SQLite.Interop.dll</ZipFileName>
-              <DestinationFilename>%Plugins%\process\SQLite.Interop.dll</DestinationFilename>
-            </FileItem>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x64">
-              <Param1 />
-              <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\DVDArt\DVDArt_Plugin\bin\Release\x64\SQLite.Interop.dll</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{8ec3d500-6ad3-43a9-8a69-709b110a0ac5}-SQLite.Interop.dll</ZipFileName>
               <DestinationFilename>%Plugins%\process\SQLite.Interop.dll</DestinationFilename>
             </FileItem>
           </Items>
@@ -324,14 +324,14 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Version>
       <Major>1</Major>
       <Minor>0</Minor>
-      <Build>5</Build>
+      <Build>6</Build>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>This plugin scans your MovingPictures, MyFilms, MyVideos, TVSeries and Music databases and downloads DVD Art, Clear Art, Clear Logo, CD Art, Banners, Actor, Writer and Director images from the fanart.tv and themoviedb.org websites where applicable.</ExtensionDescription>
     <VersionDescription>* Worked out the DVDArt issue with busy threads</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>https://github.com/Mediaportal-Plugin-Team/DVDArt/releases/download/v[Version]/[Name]-v[Version].mpe1</OnlineLocation>
-    <ReleaseDate>2024-06-03T15:15:15</ReleaseDate>
+    <ReleaseDate>2026-12-18T19:00:00</ReleaseDate>
     <Tags>dvdart, cover art, clear art, clear logo, scraper, movingpictures, tvseries, music, actors, writers, directors, myfilms</Tags>
     <PlatformCompatibility>AnyCPU</PlatformCompatibility>
     <Location>[Name]-v[Version].mpe1</Location>
@@ -360,7 +360,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
           <Description>Online stored screenshot urls separated by ; </Description>
         </SectionParam>
         <SectionParam Name="Force to uninstall on update">
-          <Value>YES</Value>
+          <Value>no</Value>
           <ValueType>Bool</ValueType>
           <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
         </SectionParam>

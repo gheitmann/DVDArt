@@ -27,6 +27,6 @@ Imports MediaPortal.Common.Utils
 <Assembly: UsesSubsystem("MP.SkinEngine")>
 <Assembly: UsesSubsystem("MP.Config")>
 
-<Assembly: AssemblyVersion("1.0.5.999")>
-<Assembly: AssemblyFileVersion("1.0.5.999")>
+<Assembly: AssemblyVersion("1.0.6.0")>
+<Assembly: AssemblyFileVersion("1.0.6.0")>
 <Assembly: NeutralResourcesLanguage("en-GB")>
