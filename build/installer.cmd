@@ -14,7 +14,7 @@ IF "%programfiles(x86)%XXX"=="XXX" GOTO 32BIT
 IF NOT EXIST "%PROGS%\Team MediaPortal\MediaPortal\" SET PROGS=C:
 
 :: Get version from DLL
-FOR /F "tokens=*" %%i IN ('..\Tools\Tools\sigcheck.exe /accepteula /nobanner /n "..\DVDArt\DVDArt_Plugin\bin\Release\DVDArt_Plugin.dll"') DO (SET version=%%i)
+FOR /F "tokens=*" %%i IN ('..\Tools\Tools\sigcheck.exe /accepteula /nobanner /n "..\DVDArt\DVDArt_Plugin\bin\x86\Release\DVDArt_Plugin.dll"') DO (SET version=%%i)
 
 :: Temp xmp2 file
 COPY ..\MPEI\DVDArt_Plugin.xmp2 ..\MPEI\DVDArt_Plugin_Temp.xmp2
