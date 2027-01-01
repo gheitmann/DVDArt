@@ -1,5 +1,13 @@
 # DVDArt Plugin
 
+## Original project
+
+- Original repository: https://github.com/m3rcury/DVDArt
+- Original author(s): m3rcury
+- Licence: GNU General Public License v2.0 or later (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MediaPortal 1.39 (x86 and x64) port of DVDArt Plugin.
 
 The process plugin scans Moving Pictures, MyFilms, MyVideos, MP-TVSeries and music databases and downloads DVD art, clear art, clear logos, banners, backdrops and cover images from fanart.tv and themoviedb.org where supported.
